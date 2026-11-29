@@ -1,6 +1,6 @@
 # skill
 
-Repository watched by **dsh-superagent**.
+Repostiory watched by **dsh-superagent**.
 
 Authorised requests arrive here as Tickets (issues, pull requests or
 comments). Each accepted Ticket is executed in an isolated DSH Session and
